@@ -18,4 +18,4 @@ No third-party services receive or process WHOOP data from this application.
 
 ## Contact
 If you have questions about this privacy policy, please contact:
-your-email@example.com
+sallysydnor@gmail.com
